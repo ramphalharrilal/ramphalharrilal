@@ -13,6 +13,8 @@
   documenting what works and building practical systems that remove friction.
 </p>
 
+I run [SZARA](https://withszara.com/), a Houston-based web design and technology studio serving the US, [Trinidad and Tobago](https://withszara.com/tt/) and clients worldwide. Two examples of my work are the [ride request form for On Tyme Transportation](https://withszara.com/work/on-tyme-transportation/) and the [service pages for Tru Luv Home & Sitters](https://withszara.com/work/tru-luv-home-sitters/).
+
 ## What I bring
 
 <table>
